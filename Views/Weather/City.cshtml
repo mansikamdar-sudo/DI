@@ -1,0 +1,30 @@
+﻿@model WeatherApp.Models.CityWeather
+
+@{
+    ViewData["Title"] = $"{Model.CityName} Weather";
+}
+
+<div class="city-details-page">
+
+    <div class="city-details-card">
+
+        <div class="city-details-header">
+            <span class="city-code">@Model.CityUniqueCode</span>
+            <h1>@Model.CityName</h1>
+        </div>
+
+        <div class="large-temperature">
+            @Model.TemperatureFahrenheit°F
+        </div>
+
+        <div class="city-date">
+            @Model.DateAndTime.ToString("dd MMMM yyyy, h:mm tt")
+        </div>
+
+        <a href="/" class="back-button">
+            ← Back to All Cities
+        </a>
+
+    </div>
+
+</div>

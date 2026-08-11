@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 14px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* -------------------------
+   Main Weather Container
+   ------------------------- */
+
+.weather-container {
+    width: 100%;
+    padding: 5px 12px;
+}
+
+    .weather-container h1 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+/* -------------------------
+   Weather Cards
+   ------------------------- */
+
+.weather-cards {
+    display: flex;
+    gap: 12px;
+    width: 780px;
+    margin: 122px auto 0 auto;
+}
+
+/* -------------------------
+   Individual Card
+   ------------------------- */
+
+.weather-card {
+    width: 253px;
+    height: 84px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+    /* -------------------------
+   Temperature Categories
+   ------------------------- */
+
+    .weather-card.cold {
+        background-color: #6db5df;
+    }
+
+    .weather-card.normal {
+        background-color: #d9ff7d;
+    }
+
+    .weather-card.hot {
+        background-color: #ffca70;
+    }
+
+/* -------------------------
+   Left Side
+   ------------------------- */
+
+.weather-info {
+    width: 110px;
+}
+
+.city-name {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.city-time {
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.details-link {
+    font-size: 10px;
+    color: #1769aa;
+    text-decoration: none;
+}
+
+    .details-link:hover {
+        text-decoration: underline;
+    }
+
+/* -------------------------
+   Divider
+   ------------------------- */
+
+.card-divider {
+    width: 1px;
+    height: 66px;
+    background-color: rgba(255, 255, 255, 0.45);
+    margin: 0 24px 0 0;
+}
+
+/* -------------------------
+   Temperature
+   ------------------------- */
+
+.temperature {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.temperature-value {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.temperature-unit {
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 5px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* -------------------------
+   City Details Page
+   ------------------------- */
+
+.city-details-page {
+    padding: 40px;
+}
+
+.city-details-card {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #f5f5f5;
+}
+
+.city-details-header h1 {
+    margin: 10px 0;
+}
+
+.large-temperature {
+    font-size: 50px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.city-date {
+    margin-bottom: 25px;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #337ab7;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+    .back-button:hover {
+        background-color: #286090;
+    }
+
+/* -------------------------
+   Responsive Design
+   ------------------------- */
+
+@media (max-width: 850px) {
+
+    .weather-cards {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .weather-card {
+        width: 280px;
+    }
+}

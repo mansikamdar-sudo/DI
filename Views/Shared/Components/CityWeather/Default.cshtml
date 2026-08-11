@@ -1,0 +1,35 @@
+﻿@model WeatherApp.Models.CityWeather
+
+<div class="weather-card @ViewBag.CssClass">
+
+    <div class="weather-info">
+
+        <div class="city-name">
+            @Model.CityName
+        </div>
+
+        <div class="city-time">
+            @Model.DateAndTime.ToString("hh:mm tt")
+        </div>
+
+        <a href="/weather/@Model.CityUniqueCode" class="details-link">
+            Details
+        </a>
+
+    </div>
+
+    <div class="card-divider"></div>
+
+    <div class="temperature">
+
+        <span class="temperature-value">
+            @Model.TemperatureFahrenheit
+        </span>
+
+        <span class="temperature-unit">
+            °F
+        </span>
+
+    </div>
+
+</div>

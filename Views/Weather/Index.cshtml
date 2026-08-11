@@ -1,0 +1,23 @@
+﻿@model List<WeatherApp.Models.CityWeather>
+
+@{
+    ViewData["Title"] = "Weather";
+}
+
+<div class="weather-container">
+
+    <h1>Weather</h1>
+
+    <div class="weather-cards">
+
+        @foreach (var city in Model)
+        {
+            @await Component.InvokeAsync(
+                "CityWeather",
+                new { cityWeather = city }
+            )
+        }
+
+    </div>
+
+</div>
